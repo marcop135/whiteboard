@@ -4,7 +4,7 @@
 
 ## Setup
 
-Node 22 (`.nvmrc`; `nvm use`).
+Use Node.js 24.21.0.
 
 ```bash
 npm ci

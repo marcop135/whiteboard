@@ -7,6 +7,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Use the local Node default instead of a project pin and run CI and deployment on Node 24.21.0.
+
 ## [1.15.1] - 2026-11-17
 
 ### Changed
