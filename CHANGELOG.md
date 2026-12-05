@@ -10,10 +10,11 @@
 ### Changed
 
 - Use the local Node default instead of a project pin and run CI and deployment on Node 24.21.0.
+- Update compatible runtime and development dependencies, including Marked 18.4.0 and Vite 6.4.6.
 
 ### Security
 
-- Update DOMPurify, cross-spawn, ws and Terser to patched versions ([#214](https://github.com/marcop135/whiteboard/issues/214)).
+- Patch DOMPurify, cross-spawn, ws, Terser and typescript-eslint vulnerabilities ([#214](https://github.com/marcop135/whiteboard/issues/214)).
 
 ## [1.15.1] - 2026-11-17
 
