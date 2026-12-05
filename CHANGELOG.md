@@ -7,6 +7,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Use the local Node default instead of a project pin and run CI and deployment on Node 24.21.0.
+
 ### Security
 
 - Update DOMPurify, cross-spawn, ws and Terser to patched versions ([#214](https://github.com/marcop135/whiteboard/issues/214)).
