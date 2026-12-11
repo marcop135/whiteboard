@@ -7,6 +7,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+
 ## [1.15.2] - 2026-12-05
 
 ### Changed
