@@ -42,8 +42,8 @@ import {
   ExclamationTriangle,
   Journals,
   QuestionCircle,
-  Robot,
   ShieldCheck,
+  Stars,
 } from "./components/icons";
 import { SITE_SHORT_NAME } from "./siteMeta";
 import {
@@ -615,7 +615,7 @@ export default function App() {
             <MainMenu.Separator />
             <MainMenu.ItemLink
               href={FOR_AGENTS_HREF}
-              icon={<Robot />}
+              icon={<Stars />}
               className="app-menu-small"
             >
               For agents

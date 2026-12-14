@@ -14,6 +14,7 @@
 
 ### Changed
 
+- Match the "For agents" icon to the sparkles used in md2pdf.
 - Show how to draw a right triangle, insert its equation and export the board as a PDF.
 - Document how Grok Build and Cursor use the same `draw-scene` skill.
 
