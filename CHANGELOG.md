@@ -7,9 +7,14 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Point clone instructions and issue links to the Whiteboard repository.
+
 ### Changed
 
-- Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+- Show how to draw a right triangle, insert its equation and export the board as a PDF.
+- Document how Grok Build and Cursor use the same `draw-scene` skill.
 
 ## [1.15.2] - 2026-12-05
 

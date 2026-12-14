@@ -1,6 +1,6 @@
 # Agent surface
 
-Maintainer notes for opening whiteboard to coding agents (v1.7.0+). Pattern ported from md2pdf.
+Claude Code, Codex, Grok Build, and Cursor share [draw-scene](../public/.well-known/agent-skills/draw-scene/SKILL.md) through `.agents/skills/` and `.claude/skills/`. Connect the client to a browser with Playwriter before running the skill.
 
 ## Control contract
 
