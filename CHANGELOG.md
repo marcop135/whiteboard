@@ -16,6 +16,7 @@
 
 - Match the "For agents" icon to the sparkles used in md2pdf.
 - Show how to draw a right triangle, insert its equation and export the board as a PDF.
+- Update marked to 18.4.1 and Playwright to 1.66.0.
 - Document how Grok Build and Cursor use the same `draw-scene` skill.
 
 ## [1.15.2] - 2026-12-05
