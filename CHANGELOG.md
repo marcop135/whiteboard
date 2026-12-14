@@ -7,6 +7,8 @@
 
 ## [Unreleased]
 
+## [1.15.3] - 2026-12-14
+
 ### Fixed
 
 - Fix Windows installs where GNU tar reads the drive letter in a package path as a remote host.
