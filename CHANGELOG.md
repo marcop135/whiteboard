@@ -9,6 +9,7 @@
 
 ### Fixed
 
+- Fix Windows installs where GNU tar reads the drive letter in a package path as a remote host.
 - Point clone instructions and issue links to the Whiteboard repository.
 
 ### Changed
