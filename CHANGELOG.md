@@ -7,9 +7,19 @@
 
 ## [Unreleased]
 
+## [1.15.3] - 2026-12-14
+
+### Fixed
+
+- Fix Windows installs where GNU tar reads the drive letter in a package path as a remote host.
+- Point clone instructions and issue links to the Whiteboard repository.
+
 ### Changed
 
-- Other copy: remove the dead dotfiles playbook link and replace the Cursor CLI section with Grok Build.
+- Match the "For agents" icon to the sparkles used in md2pdf.
+- Show how to draw a right triangle, insert its equation and export the board as a PDF.
+- Update marked to 18.4.1 and Playwright to 1.66.0.
+- Document how Grok Build and Cursor use the same `draw-scene` skill.
 
 ## [1.15.2] - 2026-12-05
 

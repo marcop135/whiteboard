@@ -11,4 +11,4 @@
 | `npm run verify:agent-readiness` | Check the agent discovery files in `dist/` |
 | `npm run assets:brand` | Render favicons and app icons from `public/favicon*.svg` |
 | `npm run brand:images` | Render the README, og:image and GitHub social images (`brand:images:check` reports stale ones) |
-| `npm run readme:shots` | Recapture the README screenshots (needs `npm run preview`) |
+| `npm run readme:shots` | Capture the example board in both themes while the preview runs on port 4173 |
