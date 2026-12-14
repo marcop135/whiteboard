@@ -56,7 +56,11 @@ async function ensure(name, version) {
   console.log(`[ensure-native-optional] ${name}@${version}`);
   await download(url, tgz);
   mkdirSync(dest, { recursive: true });
-  execFileSync("tar", ["-xzf", tgz, "-C", dest, "--strip-components=1"]);
+  // GNU tar treats the colon in a Windows drive path as a remote host separator.
+  execFileSync("tar", ["-xzf", "-", "--strip-components=1"], {
+    cwd: dest,
+    input: readFileSync(tgz),
+  });
   const bin = path.join(dest, "bin", "esbuild");
   if (existsSync(bin)) {
     try {
