@@ -7,19 +7,29 @@
 
 ## [Unreleased]
 
+## [1.15.4] - 2026-12-21
+
+### Changed
+
+- Update DOMPurify to 3.5.2, marked to 18.4.2, Playwright to 1.66.1 and the React type definitions ([#228](https://github.com/marcop135/whiteboard/pull/228)).
+
+### Security
+
+- Pin the glob used by the service worker build to 14.0.9, which clears the glob and minimatch audit advisories ([#228](https://github.com/marcop135/whiteboard/pull/228)).
+
 ## [1.15.3] - 2026-12-14
 
 ### Fixed
 
-- Fix Windows installs where GNU tar reads the drive letter in a package path as a remote host.
-- Point clone instructions and issue links to the Whiteboard repository.
+- Fix Windows installs where GNU tar reads the drive letter in a package path as a remote host ([#223](https://github.com/marcop135/whiteboard/pull/223), [#221](https://github.com/marcop135/whiteboard/issues/221)).
+- Point clone instructions and issue links to the Whiteboard repository ([#222](https://github.com/marcop135/whiteboard/pull/222)).
 
 ### Changed
 
-- Match the "For agents" icon to the sparkles used in md2pdf.
-- Show how to draw a right triangle, insert its equation and export the board as a PDF.
-- Update marked to 18.4.1 and Playwright to 1.66.0.
-- Document how Grok Build and Cursor use the same `draw-scene` skill.
+- Match the "For agents" icon to the sparkles used in md2pdf ([#224](https://github.com/marcop135/whiteboard/pull/224)).
+- Show how to draw a right triangle, insert its equation and export the board as a PDF ([#222](https://github.com/marcop135/whiteboard/pull/222)).
+- Update marked to 18.4.1 and Playwright to 1.66.0 ([#225](https://github.com/marcop135/whiteboard/pull/225)).
+- Document how Grok Build and Cursor use the same `draw-scene` skill ([#222](https://github.com/marcop135/whiteboard/pull/222)).
 
 ## [1.15.2] - 2026-12-05
 
