@@ -7,13 +7,15 @@
 
 ## [Unreleased]
 
+## [1.15.4] - 2026-12-21
+
 ### Changed
 
-- Update DOMPurify to 3.5.2, marked to 18.4.2, Playwright to 1.66.1 and the React type definitions.
+- Update DOMPurify to 3.5.2, marked to 18.4.2, Playwright to 1.66.1 and the React type definitions ([#228](https://github.com/marcop135/whiteboard/pull/228)).
 
 ### Security
 
-- Pin the glob used by the service worker build to 14.0.9, which clears the glob and minimatch audit advisories.
+- Pin the glob used by the service worker build to 14.0.9, which clears the glob and minimatch audit advisories ([#228](https://github.com/marcop135/whiteboard/pull/228)).
 
 ## [1.15.3] - 2026-12-14
 
