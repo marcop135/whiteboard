@@ -7,6 +7,8 @@
 
 ## [Unreleased]
 
+## [1.15.5] - 2027-01-02
+
 ### Changed
 
 - Update DOMPurify to 3.5.3, KaTeX to 0.19.8 and marked to 18.4.5 ([#234](https://github.com/marcop135/whiteboard/issues/234)).
