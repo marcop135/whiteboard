@@ -7,6 +7,15 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Update DOMPurify to 3.5.3, KaTeX to 0.19.8 and marked to 18.4.5 ([#234](https://github.com/marcop135/whiteboard/issues/234)).
+- Update setup-node to 7.2.0 ([#234](https://github.com/marcop135/whiteboard/issues/234)).
+
+### Security
+
+- Update parse5 through jsdom 31 and glob to 15.0.21 to clear audit advisories in the test and build tools ([#234](https://github.com/marcop135/whiteboard/issues/234)).
+
 ## [1.15.4] - 2026-12-21
 
 ### Changed
